@@ -1,0 +1,534 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #10101c;
+    color: white;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* NAVIGATION */
+header {
+    background-color: #171727;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.logo span,
+footer span {
+    color: #ffb347;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: #ffb347;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+
+    background:
+    linear-gradient(rgba(10,10,25,0.65),
+    rgba(10,10,25,0.8)),
+    url("https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1600")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #ffb347;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 75px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p:not(.tag) {
+    font-size: 17px;
+    color: #dddddd;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ffb347;
+    color: #171727;
+    padding: 13px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/* COMMON SECTIONS */
+.section {
+    padding: 85px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.about-content h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.section-heading p:not(.tag) {
+    color: #bbbbbb;
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    background-color: #171727;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content p:not(.tag) {
+    color: #c5c5d0;
+    margin-bottom: 18px;
+}
+
+/* EVENT CARDS */
+.events {
+    background-color: #10101c;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.event-card {
+    background-color: #202034;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+}
+
+.event-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #ffb347;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #ccccd5;
+}
+
+/* GALLERY */
+.gallery {
+    background-color: #171727;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.02);
+}
+
+/* FESTIVAL INFORMATION */
+.info {
+    background-color: #10101c;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.info-box {
+    background-color: #202034;
+    padding: 35px 15px;
+    border-radius: 10px;
+    border-bottom: 3px solid #ffb347;
+}
+
+.info-box h3 {
+    color: #ffb347;
+    font-size: 40px;
+}
+
+.info-box p {
+    color: #ccccd5;
+}
+
+/* FOOTER */
+footer {
+    background-color: #080812;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #bbbbbb;
+    margin: 8px 0;
+}
+
+.copyright {
+    border-top: 1px solid #333344;
+    margin-top: 25px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .navbar {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar ul {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .event-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar ul {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2,
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .event-grid,
+    .gallery-grid,
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 240px;
+    }
+
+    .about-image img {
+        height: 260px;
+    }
+}
+
+/* ==================================
+   PRINT SETTINGS - A4 PAGE
+================================== */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    * {
+        box-sizing: border-box;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    html, body {
+        width: 100%;
+        background: white !important;
+        color: #222 !important;
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+
+    header {
+        background: #171727 !important;
+        padding: 12px 20px;
+    }
+
+    .navbar {
+        flex-wrap: nowrap;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .navbar a {
+        color: white !important;
+        font-size: 9pt;
+    }
+
+    .logo {
+        font-size: 18pt;
+    }
+
+    .hero {
+        min-height: 0;
+        height: 230px;
+        padding: 35px;
+
+        background:
+        linear-gradient(rgba(10,10,25,0.55),
+        rgba(10,10,25,0.7)),
+        url("https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1200")
+        center/cover no-repeat !important;
+
+        color: white !important;
+        break-inside: avoid;
+    }
+
+    .hero h1 {
+        font-size: 34pt;
+    }
+
+    .hero-content p:not(.tag) {
+        color: white !important;
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .section {
+        padding: 30px 20px;
+    }
+
+    .about {
+        gap: 20px;
+        background: #f1f1f1 !important;
+        color: #222 !important;
+        flex-direction: row;
+    }
+
+    .about-image img {
+        height: 210px;
+    }
+
+    .about-content p:not(.tag),
+    .section-heading p:not(.tag),
+    .card-content p,
+    .info-box p {
+        color: #444 !important;
+    }
+
+    .section-heading {
+        margin-bottom: 20px;
+    }
+
+    .section-heading h2,
+    .about-content h2 {
+        font-size: 22pt;
+        color: #171727 !important;
+    }
+
+    .event-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .event-card {
+        background: #f1f1f1 !important;
+        color: #222 !important;
+        break-inside: avoid;
+    }
+
+    .event-card img {
+        height: 125px;
+    }
+
+    .card-content {
+        padding: 12px;
+    }
+
+    .card-content h3 {
+        font-size: 13pt;
+    }
+
+    .gallery {
+        background: white !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gallery-grid img {
+        height: 170px;
+    }
+
+    .info {
+        background: #f1f1f1 !important;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .info-box {
+        background: #202034 !important;
+        color: white !important;
+        padding: 18px 8px;
+        break-inside: avoid;
+    }
+
+    .info-box h3 {
+        font-size: 24pt;
+    }
+
+    footer {
+        background: #171727 !important;
+        color: white !important;
+        padding: 22px;
+    }
+
+    footer p {
+        color: white !important;
+    }
+
+    .copyright {
+        border-color: #777;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .event-card,
+    .gallery-grid img,
+    .info-box,
+    .about-image {
+        break-inside: avoid;
+    }
+
+    a {
+        text-decoration: none !important;
+    }
+}

@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Chitkara University</title>
+</head>
+<body>
+
+<header>
+    <h1 align="center">STUDENT PORTAL</h1>
+    <p align="center">Chitkara University | Academic Dashboard</p>
+    <hr>
+</header>
+
+<nav>
+    <h2>Quick Navigation</h2>
+    <p>
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#academics">Academics</a> |
+        <a href="#announcements">Announcements</a> |
+        <a href="#feedback">Feedback</a> |
+        <a href="#contact">Contact</a>
+    </p>
+</nav>
+<hr>
+
+<main>
+<section id="dashboard">
+    <h2>Welcome to Your Dashboard</h2>
+    <p>
+        The student portal provides quick access to academic information,
+        college announcements and feedback facilities.
+    </p>
+
+    <table border="1" width="100%" cellpadding="7">
+        <caption><strong>Portal Overview</strong></caption>
+        <tr>
+            <th>Section</th>
+            <th>Purpose</th>
+            <th>Quick Link</th>
+        </tr>
+        <tr>
+            <td>Academic Records</td>
+            <td>Review subjects and academic information.</td>
+            <td><a href="#academics">View Academics</a></td>
+        </tr>
+        <tr>
+            <td>Announcements</td>
+            <td>Read important college updates.</td>
+            <td><a href="#announcements">View Updates</a></td>
+        </tr>
+        <tr>
+            <td>Feedback</td>
+            <td>Share suggestions and concerns.</td>
+            <td><a href="#feedback">Give Feedback</a></td>
+        </tr>
+    </table>
+</section>
+
+<hr>
+
+<section id="academics">
+    <h2>Academic Information</h2>
+
+    <table border="1" width="100%" cellpadding="7">
+        <tr>
+            <th>Particular</th>
+            <th>Details</th>
+        </tr>
+        <tr>
+            <td>Program</td>
+            <td>B.Tech Computer Science and Engineering</td>
+        </tr>
+        <tr>
+            <td>Academic Year</td>
+            <td>2026–2027</td>
+        </tr>
+        <tr>
+            <td>Department</td>
+            <td>Computer Science and Engineering</td>
+        </tr>
+    </table>
+
+    <h3>Current Subjects</h3>
+    <ol>
+        <li>Programming in C</li>
+        <li>HTML5 for Web Development</li>
+        <li>Mathematics</li>
+        <li>Computer Fundamentals</li>
+        <li>Communication Skills</li>
+    </ol>
+
+    <h3>Sample Weekly Timetable</h3>
+    <table border="1" width="100%" cellpadding="6">
+        <tr>
+            <th>Day</th>
+            <th>Morning</th>
+            <th>Afternoon</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Programming in C</td>
+            <td>Mathematics</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>HTML5 Lab</td>
+            <td>Communication Skills</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Computer Fundamentals</td>
+            <td>Programming Lab</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>Mathematics</td>
+            <td>HTML5 Lab</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Programming in C</td>
+            <td>Practical Activities</td>
+        </tr>
+    </table>
+    <p><small>Note: This timetable is for demonstration only.</small></p>
+</section>
+
+<hr>
+
+<section id="announcements">
+    <h2>College Announcements</h2>
+
+    <article>
+        <h3>Laboratory Submissions</h3>
+        <p>
+            Complete assigned laboratory experiments and maintain
+            your practical records.
+        </p>
+    </article>
+
+    <article>
+        <h3>Academic Activities</h3>
+        <p>
+            Check official notices for examinations, workshops,
+            competitions and department events.
+        </p>
+    </article>
+
+    <article>
+        <h3>Library Resources</h3>
+        <p>
+            Use library books and online resources for assignments
+            and examination preparation.
+        </p>
+    </article>
+</section>
+
+<hr>
+
+<section id="feedback">
+    <h2>Student Feedback Form</h2>
+    <p>Share your experience and suggestions.</p>
+
+    <form action="#" method="post">
+        <table width="100%" cellpadding="5">
+            <tr>
+                <td width="50%">
+                    <label for="name">Student Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </td>
+                <td>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="category">Feedback Category:</label><br>
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option>Academics</option>
+                        <option>Laboratory</option>
+                        <option>Library</option>
+                        <option>Portal Navigation</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+                <td>
+                    <label for="rating">Overall Experience:</label><br>
+                    <select id="rating" name="rating" required>
+                        <option value="">Select Rating</option>
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Average</option>
+                        <option>Needs Improvement</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <label for="comments">Comments and Suggestions:</label><br>
+                    <textarea id="comments" name="comments" rows="3"
+                              cols="60" required></textarea>
+                </td>
+            </tr>
+        </table>
+
+        <p align="center">
+            <input type="submit" value="SUBMIT FEEDBACK">
+            <input type="reset" value="CLEAR FORM">
+        </p>
+    </form>
+</section>
+</main>
+
+<aside>
+    <h3>Student Support</h3>
+    <p>
+        For academic assistance, contact your faculty coordinator
+        or the relevant university department.
+    </p>
+    <p>
+        <a href="https://www.chitkara.edu.in/" target="_blank">
+            Official University Website
+        </a>
+    </p>
+</aside>
+
+<footer id="contact">
+    <hr>
+    <h3>Contact Information</h3>
+    <p>
+        Email:
+        <a href="mailto:cu@chitkara.edu.in">cu@chitkara.edu.in</a>
+    </p>
+    <p align="center">Student Portal | Academic Year 2026–2027</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background-color: #edf2f7;
+            color: #263445;
+        }
+
+        /* Element selector */
+        h1 {
+            color: #ffffff;
+            text-align: center;
+            font-size: 30px;
+            margin: 0;
+        }
+
+        h2 {
+            color: #17365d;
+            border-bottom: 2px solid #159a9c;
+            padding-bottom: 8px;
+            font-size: 20px;
+        }
+
+        /* Class selector */
+        .profile {
+            max-width: 850px;
+            min-height: 900px;
+            margin: auto;
+            background-color: white;
+            border: 1px solid #d5dee8;
+        }
+
+        .header {
+            background-color: #17365d;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .header p {
+            color: #dce8f5;
+            margin-bottom: 0;
+        }
+
+        .content {
+            padding: 30px 40px;
+        }
+
+        .info {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #425466;
+        }
+
+        /* ID selector */
+        #student {
+            background-color: #f1f6fa;
+            padding: 18px;
+            border-left: 4px solid #159a9c;
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .personal-details {
+            flex: 1;
+        }
+
+        .student-photo {
+            width: 130px;
+            height: 150px;
+            border: 2px solid #159a9c;
+            object-fit: cover;
+            margin-left: 20px;
+        }
+
+        /* Attribute selector */
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #bdcbd8;
+            border-radius: 5px;
+            margin-top: 8px;
+        }
+
+        /* Combined selector */
+        p.info {
+            font-weight: 500;
+        }
+
+        /* Inheritance */
+        .content {
+            font-family: Arial, sans-serif;
+            color: #263445;
+        }
+
+        /* Specificity */
+        p {
+            color: #64748b;
+        }
+
+        .highlight {
+            color: #159a9c;
+        }
+
+        #special {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .details {
+            display: flex;
+            gap: 25px;
+        }
+
+        .details div {
+            flex: 1;
+        }
+
+        input[type="submit"] {
+            background-color: #17365d;
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        /* PRINT SETTINGS */
+        @page {
+            size: A4;
+            margin: 10mm;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .profile {
+                max-width: none;
+                width: 100%;
+                min-height: 277mm;
+                border: 1px solid #d5dee8;
+            }
+
+            .content {
+                padding: 30px 35px;
+            }
+
+            .header {
+                padding: 40px;
+            }
+
+            .footer {
+                margin-top: 40px;
+            }
+
+            input[type="submit"] {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <div class="header">
+        <h1>STUDENT PROFILE</h1>
+        <p>Personal & Academic Information</p>
+    </div>
+
+    <div class="content">
+
+        <h2>01. Personal Information</h2>
+
+        <div id="student">
+
+            <div class="personal-details">
+                <p class="info">Name: Ridhima</p>
+                <p class="info">Course: Computer Science Engineering</p>
+                <p class="info">University: Chitkara University</p>
+            </div>
+
+            <img src="C:\Users\ridhi\OneDrive\Documents\ridhima.jpeg"
+                 alt="Student Photo"
+                 class="student-photo">
+
+        </div>
+
+        <h2>02. Academic Details</h2>
+
+        <div class="details">
+            <div>
+                <p class="info">Roll Number</p>
+                <p class="highlight" id="special">2610990962</p>
+            </div>
+
+            <div>
+                <p class="info">Department</p>
+                <p class="highlight">Computer Science</p>
+            </div>
+        </div>
+
+        <h2>03. About Me</h2>
+
+        <p class="info">
+            I am a Computer Science Engineering student interested
+            in technology, programming, and learning new skills.
+            I enjoy exploring new concepts and developing practical
+            knowledge through projects and activities.
+        </p>
+
+        <h2>04. Contact Information</h2>
+
+        <form>
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number">
+
+            <br>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+
+            <br>
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <div class="footer">
+            Chitkara University | Student Profile
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Store</title>
+
+    <style>
+
+        /* Box sizing property */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            color: #222222;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            margin: 0 0 6px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 0;
+            color: #cccccc;
+        }
+
+        /* Product section */
+        .container {
+            background-color: #e2e2e2;
+            padding: 20px;
+            margin: 18px auto;
+            border: 1px solid #c5c5c5;
+            border-radius: 8px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #222222;
+            margin-top: 0;
+        }
+
+        /* Product cards layout */
+        .products {
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* Individual product card */
+        .card {
+            width: 30%;
+            height: 230px;
+            padding: 12px;
+            margin: 5px;
+            border: 1px solid #bdbdbd;
+            border-radius: 8px;
+            background-color: white;
+            text-align: center;
+
+            /* Fix for button alignment */
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card h3 {
+            color: #222222;
+            margin: 8px 0 5px;
+            min-height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Product icon */
+        .product-icon {
+            font-size: 32px;
+            background-color: #eeeeee;
+            height: 50px;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+        }
+
+        /* Product description */
+        .card p:not(.price) {
+            font-size: 13px;
+            margin: 5px 0;
+            min-height: 32px;
+        }
+
+        /* Product price */
+        .price {
+            color: #333333;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 6px 0;
+        }
+
+        /* Buy button */
+        button {
+            background-color: #222222;
+            color: white;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+
+            /* Keeps buttons at the bottom */
+            margin-top: auto;
+            align-self: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        footer p {
+            margin: 3px;
+        }
+
+        /* Print layout */
+        @media print {
+
+            @page {
+                size: A4 portrait;
+                margin: 10mm;
+            }
+
+            body {
+                padding: 0;
+                background-color: white;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .container {
+                margin: 12px 0;
+            }
+
+            .card {
+                break-inside: avoid;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>PRODUCT STORE</h1>
+        <p>Discover Quality Products at Affordable Prices</p>
+    </header>
+
+    <!-- Products Section -->
+    <div class="container">
+
+        <h2>Our Featured Products</h2>
+
+        <div class="products">
+
+            <!-- Product 1 -->
+            <div class="card">
+                <div class="product-icon">🎧</div>
+                <h3>Wireless Headphones</h3>
+                <p>High quality sound with comfortable design.</p>
+                <p class="price">₹1,499</p>
+                <button>Buy Now</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+                <div class="product-icon">⌚</div>
+                <h3>Smart Watch</h3>
+                <p>Track your fitness and daily activities.</p>
+                <p class="price">₹2,499</p>
+                <button>Buy Now</button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+                <div class="product-icon">🎒</div>
+                <h3>Travel Backpack</h3>
+                <p>Stylish and spacious bag for everyday use.</p>
+                <p class="price">₹999</p>
+                <button>Buy Now</button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="card">
+                <div class="product-icon">👟</div>
+                <h3>Sports Shoes</h3>
+                <p>Comfortable shoes for everyday activities.</p>
+                <p class="price">₹1,899</p>
+                <button>Buy Now</button>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="card">
+                <div class="product-icon">📱</div>
+                <h3>Smartphone</h3>
+                <p>Modern design with powerful performance.</p>
+                <p class="price">₹12,999</p>
+                <button>Buy Now</button>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="card">
+                <div class="product-icon">📷</div>
+                <h3>Digital Camera</h3>
+                <p>Capture your favourite moments clearly.</p>
+                <p class="price">₹5,499</p>
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Product Store | Quality and Customer Satisfaction</p>
+        <p>Contact: support@productstore.com</p>
+    </footer>
+
+</body>
+</html>

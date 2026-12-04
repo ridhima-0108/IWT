@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Styling Demonstration</title>
+    <link rel="stylesheet" href="11-style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: #176B87;
+            border-bottom: 2px solid #176B87;
+            padding-bottom: 4px;
+        }
+
+        .highlight {
+            background-color: #e5f4f8;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        #special {
+            color: #176B87;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS Styling Demonstration</h1>
+        <p>Introduction to Web Technologies | Practical 21–22</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>1. Introduction to CSS</h2>
+            <p>
+                CSS stands for <b>Cascading Style Sheets</b>.
+                It is used to control the appearance and layout
+                of HTML webpages.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Types of CSS</h2>
+
+            <div class="highlight">
+                <p><b>Inline CSS:</b> Applied directly to an HTML element.</p>
+                <p><b>Internal CSS:</b> Written inside the style tag in the head.</p>
+                <p><b>External CSS:</b> Written in a separate .css file.</p>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>3. CSS Selectors</h2>
+            <p>Element selector: Styles all elements of a particular type.</p>
+            <p class="highlight">Class selector: Styles elements with the same class.</p>
+            <p id="special">ID selector: Styles a specific element using its ID.</p>
+        </section>
+
+        <section>
+            <h2>4. Colours and Units</h2>
+
+            <div class="color-box">
+                <div class="color1">Blue</div>
+                <div class="color2">Green</div>
+                <div class="color3">Orange</div>
+            </div>
+
+            <p>CSS units include px, %, em and rem.</p>
+            <p style="font-size: 18px; color: #176B87;">
+                This text demonstrates inline CSS using pixels.
+            </p>
+        </section>
+
+        <section>
+            <h2>5. Typography and Text Styling</h2>
+            <p><b>Bold text</b> | <i>Italic text</i> | <u>Underlined text</u></p>
+            <p class="uppercase">Text transformation example</p>
+            <p class="center">Centered text alignment</p>
+            <p class="spacing">Letter spacing example</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed using HTML and CSS</p>
+        <p>Learning Web Technology</p>
+    </footer>
+
+</body>
+</html>

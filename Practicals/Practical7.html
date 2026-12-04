@@ -1,0 +1,191 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1 align="center">STUDENT REGISTRATION PORTAL</h1>
+        <p align="center">Academic Session 2026-27</p>
+        <hr>
+    </header>
+
+    <form>
+
+        <fieldset>
+            <legend><b>1. Personal Information</b></legend>
+
+            First Name:
+            <input type="text" name="fname" required
+            minlength="3" maxlength="30"
+            pattern="[A-Za-z ]+"
+            placeholder="First Name">
+
+            Last Name:
+            <input type="text" name="lname" required
+            minlength="3" maxlength="30"
+            pattern="[A-Za-z ]+"
+            placeholder="Last Name">
+
+            <br><br>
+
+            Email:
+            <input type="email" name="email" required
+            placeholder="example@gmail.com">
+
+            Password:
+            <input type="password" name="password" required
+            minlength="8" maxlength="20"
+            placeholder="8-20 characters">
+
+            <br><br>
+
+            Age:
+            <input type="number" name="age"
+            required min="16" max="60">
+
+            Date of Birth:
+            <input type="date" name="dob" required>
+
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender"
+            value="Male" required> Male
+
+            <input type="radio" name="gender"
+            value="Female"> Female
+
+            <input type="radio" name="gender"
+            value="Other"> Other
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>2. Academic Information</b></legend>
+
+            Registration Number:
+            <input type="text" name="regno"
+            required pattern="[A-Za-z0-9]{5,15}"
+            title="Enter 5 to 15 letters or numbers">
+
+            <br><br>
+
+            Select Course:
+
+            <select name="course" required>
+                <option value="">--Select Course--</option>
+                <option>B.Tech Computer Science</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+                <option>B.Tech Information Technology</option>
+            </select>
+
+            <br><br>
+
+            Year of Study:
+
+            <select name="year" required>
+                <option value="">--Select Year--</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Fourth Year</option>
+            </select>
+
+            <br><br>
+
+            Previous Qualification:
+            <input type="text" name="qualification"
+            required minlength="2" maxlength="40">
+
+            <br><br>
+
+            Skills:
+
+            <input type="checkbox" name="skills" value="C"> C
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="Python"> Python
+            <input type="checkbox" name="skills" value="Java"> Java
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>3. Contact Information</b></legend>
+
+            Phone Number:
+            <input type="tel" name="phone" required
+            pattern="[0-9]{10}" maxlength="10"
+            placeholder="10-digit mobile number">
+
+            <br><br>
+
+            Alternate Email:
+            <input type="email" name="alternate_email"
+            placeholder="Optional email">
+
+            <br><br>
+
+            Address:
+            <br>
+
+            <textarea name="address" rows="3" cols="40"
+            required minlength="10" maxlength="150"
+            placeholder="Enter complete address"></textarea>
+
+            <br><br>
+
+            City:
+            <input type="text" name="city"
+            required minlength="2" maxlength="30">
+
+            State:
+            <input type="text" name="state"
+            required minlength="2" maxlength="30">
+
+            <br><br>
+
+            PIN Code:
+            <input type="text" name="pincode"
+            required pattern="[0-9]{6}"
+            maxlength="6" placeholder="6-digit PIN">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>4. Declaration</b></legend>
+
+            <input type="checkbox" name="declaration" required>
+            I declare that all the information provided is correct.
+
+        </fieldset>
+
+        <br>
+
+        <p align="center">
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Clear Form</button>
+        </p>
+
+    </form>
+
+    <hr>
+
+    <footer align="center">
+        <p><b>Student Registration Portal</b></p>
+        <p>© 2026 College Admissions | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

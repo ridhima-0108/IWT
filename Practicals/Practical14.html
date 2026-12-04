@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Menu</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Box sizing */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5e9;
+            color: #49352a;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #8b3025;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            margin: 0 0 6px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 0;
+            color: #ffe4d6;
+        }
+
+        /* Menu section */
+        .container {
+            background-color: #f4dfc5;
+            padding: 20px;
+            margin: 18px auto;
+            border: 1px solid #dfc4a4;
+            border-radius: 8px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #713025;
+            margin-top: 0;
+        }
+
+        /* Flexbox menu layout */
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: stretch;
+            gap: 15px;
+        }
+
+        /* Individual food cards */
+        .food-card {
+            flex: 1 1 calc(33.33% - 15px);
+            min-width: 190px;
+            padding: 15px;
+            border: 1px solid #dfc4a4;
+            border-radius: 8px;
+            background-color: #fffdf9;
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .food-icon {
+            font-size: 38px;
+            background-color: #fce8d5;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .food-card h3 {
+            color: #713025;
+            margin: 10px 0 5px;
+        }
+
+        .food-card p {
+            font-size: 13px;
+            line-height: 1.4;
+            margin: 5px 0;
+        }
+
+        .price {
+            color: #a34b24;
+            font-size: 18px !important;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #8b3025;
+            color: white;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 650px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .menu {
+                flex-direction: column;
+            }
+
+            .food-card {
+                width: 100%;
+                min-width: 0;
+            }
+
+        }
+
+        /* Footer */
+        footer {
+            background-color: #8b3025;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        footer p {
+            margin: 3px;
+        }
+
+        /* Print layout */
+        @media print {
+
+            @page {
+                size: A4 portrait;
+                margin: 10mm;
+            }
+
+            body {
+                padding: 0;
+                background-color: white;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .container {
+                margin: 12px 0;
+            }
+
+            .menu {
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .food-card {
+                flex: 1 1 calc(33.33% - 10px);
+                min-width: 0;
+                padding: 10px;
+                break-inside: avoid;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>THE FOOD CORNER</h1>
+        <p>Delicious Food | Fresh Ingredients | Great Taste</p>
+    </header>
+
+    <!-- Food Menu -->
+    <div class="container">
+
+        <h2>OUR SPECIAL MENU</h2>
+
+        <div class="menu">
+
+            <!-- Food 1 -->
+            <div class="food-card">
+                <div class="food-icon">🍕</div>
+                <h3>Margherita Pizza</h3>
+                <p>Fresh cheese, tomato sauce and herbs.</p>
+                <p class="price">₹199</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 2 -->
+            <div class="food-card">
+                <div class="food-icon">🍔</div>
+                <h3>Classic Burger</h3>
+                <p>Fresh vegetables with a crispy patty.</p>
+                <p class="price">₹149</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 3 -->
+            <div class="food-card">
+                <div class="food-icon">🍝</div>
+                <h3>White Sauce Pasta</h3>
+                <p>Creamy pasta with herbs and cheese.</p>
+                <p class="price">₹179</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 4 -->
+            <div class="food-card">
+                <div class="food-icon">🥪</div>
+                <h3>Grilled Sandwich</h3>
+                <p>Toasted bread with fresh vegetables.</p>
+                <p class="price">₹99</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 5 -->
+            <div class="food-card">
+                <div class="food-icon">🍟</div>
+                <h3>French Fries</h3>
+                <p>Crispy golden fries served with tasty dip.</p>
+                <p class="price">₹89</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 6 -->
+            <div class="food-card">
+                <div class="food-icon">🥞</div>
+                <h3>Chocolate Pancakes</h3>
+                <p>Soft pancakes topped with chocolate.</p>
+                <p class="price">₹129</p>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>THE FOOD CORNER | Fresh Food, Happy Moments</p>
+        <p>Contact: foodcorner@example.com</p>
+    </footer>
+
+</body>
+</html>
