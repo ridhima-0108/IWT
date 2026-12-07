@@ -1,0 +1,13 @@
+PRACTICAL 13: PRODUCT STORE LAYOUT
+
+AIM
+To design a product or service card layout using margins, padding, borders, backgrounds, width, height and the CSS box-sizing property.
+
+INFORMATION ABOUT THE CODE
+The page presents multiple product cards inside a store layout. CSS controls the page background, header, card dimensions, spacing, borders, rounded corners and text appearance. Flexbox properties arrange the cards and help manage spacing and wrapping. The box-sizing property makes element dimensions easier to control, while buttons represent product actions.
+
+MAIN HTML/CSS CONCEPTS USED
+<button>, <div>, <footer>, <h1>, <h2>, <h3>, <header>, <p>.
+
+NOTE
+This note describes the code in the matching Practical13.html file.

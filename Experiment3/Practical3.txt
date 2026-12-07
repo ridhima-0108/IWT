@@ -1,0 +1,13 @@
+PRACTICAL 3: COMPUTER SCIENCE DEPARTMENT WEBPAGE
+
+AIM
+To create a department webpage using semantic HTML5 elements and navigation links.
+
+INFORMATION ABOUT THE CODE
+The webpage is organised with header, nav, main, section, article, aside and footer elements. It presents information about the Computer Science department, courses, faculty and contact details. Anchor links connect the navigation menu to sections within the same page. Images and lists are used to make the information easier to understand.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <article>, <aside>, <b>, <br>, <footer>, <h1>, <h2>, <h3>, <header>, <hr>, <img>, <li>, <main>, <nav>, <p>, <section>, <ul>.
+
+NOTE
+This note describes the code in the matching Practical3.html file.

@@ -1,0 +1,13 @@
+PRACTICAL 6: STUDENT REGISTRATION PORTAL
+
+AIM
+To create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
+
+INFORMATION ABOUT THE CODE
+The form is divided into logical groups using fieldset and legend. Input elements collect details such as names and contact information. Radio buttons and checkboxes allow users to select options, select and option create dropdown lists, and textarea accepts longer responses. Required and other input attributes provide basic browser-side form checks. A submit button is included to submit the form.
+
+MAIN HTML/CSS CONCEPTS USED
+<b>, <br>, <button>, <fieldset>, <footer>, <form>, <h1>, <header>, <hr>, <input>, <legend>, <option>, <p>, <select>, <table>, <td>, <textarea>, <tr>.
+
+NOTE
+This note describes the code in the matching Practical6.html file.

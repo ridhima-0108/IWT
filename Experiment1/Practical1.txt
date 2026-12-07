@@ -1,0 +1,94 @@
+1.Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+2.Objectives:
+•	To understand client–server architecture.
+•	To study HTTP and HTTPS protocols.
+•	To understand HTTP requests, responses, and status codes.
+•	To observe network activity using Browser Developer Tools.
+
+3.Introduction:
+Web technology includes the tools, programming languages, and protocols used to develop websites and web applications. Websites allow users to access information, communicate, shop, study, and use online services.
+Client–server architecture is a fundamental concept in web technology. In this model, a client requests resources from a server, and the server processes the request and returns a response. For example, when a user opens a website in Google Chrome, the browser requests the webpage from the web server, which sends the required content back to the browser.
+HTTP and HTTPS are the main protocols used for web communication. Browser Developer Tools help developers inspect requests and responses and understand how webpages load.
+
+4.Theory:
+4.1 Client–Server Architecture
+ 
+Client–server architecture is a computing model in which tasks are divided between clients and servers.
+•	Client: A device or application, such as a web browser, that requests information or services.
+•	Server: A computer or software program that provides resources and services to clients.
+•	Network: Connects the client and server and transfers data between them.
+•	Protocols: Define communication rules, such as HTTP and TCP/IP.
+Working:
+1.	The user enters a website address in the browser.
+2.	The browser locates the server using the domain name.
+3.	The browser sends a request to the server.
+4.	The server processes the request and returns a response.
+5.	The browser displays the webpage and loads additional resources when needed.
+4.2 HTTP Request and Response
+HTTP stands for Hypertext Transfer Protocol. It is an application-layer protocol used to transfer webpages and other resources between browsers and servers. HTTP follows a request–response model and is stateless at the protocol level.
+An HTTP request is sent by the client to obtain a resource or perform an operation. It contains a URL, request method, headers, and sometimes a body.
+Common HTTP methods include:
+•	GET: Retrieves a resource.
+•	POST: Sends data to the server.
+•	PUT: Creates or replaces a resource.
+•	DELETE: Requests deletion of a resource.
+An HTTP response is returned by the server. It contains a status code, response headers, and, where applicable, a response body.
+Common status codes include:
+•	200 OK: Request successful.
+•	301 Moved Permanently: Resource has moved permanently.
+•	400 Bad Request: Invalid request.
+•	403 Forbidden: Access denied.
+•	404 Not Found: Resource not found.
+•	500 Internal Server Error: Server encountered an error.
+4.3 HTTP vs HTTPS
+HTTPS stands for Hypertext Transfer Protocol Secure. It uses TLS encryption to protect communication between a browser and a server.
+Feature	HTTP	HTTPS
+Security	No transport encryption	Encrypted communication
+Default port	80	443
+URL	http://	https://
+Usage	General web communication	Banking, shopping, login pages
+4.4 Browser Developer Tools
+Browser Developer Tools are built-in browser utilities used to inspect, debug, and optimize websites.
+The Network panel helps developers observe:
+•	Request URLs and HTTP methods.
+•	Response status codes.
+•	Request and response headers.
+•	Resource types, such as images and scripts.
+•	Resource loading times and response data.
+These features help identify errors and understand how webpages communicate with servers.
+5. Procedure
+ 1.	Open Google Chrome or another modern browser.
+2.	Visit https://developer.mozilla.org/.
+3.	Press F12 or Ctrl + Shift + I to open Developer Tools in Chrome on Windows.
+4.	Select the Network tab.
+5.	Reload the webpage while network recording is enabled.
+6.	Observe the requests generated during page loading.
+7.	Select the main document request and inspect its URL, method, and status code under Headers.
+8.	Open Response or Preview to examine the returned content.
+9.	Inspect other requests for images, stylesheets, and JavaScript files.
+10.	Record the observations.
+
+ 
+
+
+
+
+6. Observations
+Parameter	Observation
+Request URL	Address of the requested resource
+Request Method	Commonly GET
+Status Code	Indicates the result of a request
+Request Headers	Information about the request
+Response Headers	Information about the server response
+Response Body	Returned HTML or other resource data
+Loading Time	Time taken to load the resource
+The browser sends requests for the main webpage and may send additional requests for images, stylesheets, and scripts. The Network panel displays these requests and their responses.
+7. Result
+Client–server architecture was studied, and HTTP requests and responses were observed using Browser Developer Tools. Request methods, status codes, headers, and webpage resources were examined through the Network panel.
+8. Conclusion
+The experiment demonstrated how browsers and web servers communicate using HTTP and HTTPS. It also showed how Browser Developer Tools can be used to inspect network requests, responses, status codes, and webpage resources. This knowledge is useful for understanding web development and troubleshooting website problems.
+9. References
+1.	Unit 1 – Introduction to Web Technologies, Chitkara University.
+2.	MDN Web Docs: https://developer.mozilla.org/en-US/docs/Web/HTTP
+3.	Chrome DevTools: https://developer.chrome.com/docs/devtools/
+

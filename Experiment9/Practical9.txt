@@ -1,0 +1,13 @@
+PRACTICAL 9: STUDENT PORTAL
+
+AIM
+To create a college or student portal webpage with a well-organised navigation menu, clearly structured content sections, buttons, forms and feedback messages.
+
+INFORMATION ABOUT THE CODE
+The portal is divided into sections for dashboard information, academics, announcements, feedback and contact details. Navigation links use section IDs to move around the page. Tables organise academic information and timetable details. A feedback form uses labels, input fields, a dropdown and a textarea to collect responses. Semantic HTML elements improve the organisation of the page.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <article>, <aside>, <br>, <caption>, <footer>, <form>, <h1>, <h2>, <h3>, <header>, <hr>, <input>, <label>, <li>, <main>, <nav>, <ol>, <option>, <p>, <section>, <select>, <small>, <strong>, <table>, <td>, <textarea>, <th>, <tr>.
+
+NOTE
+This note describes the code in the matching Practical9.html file.

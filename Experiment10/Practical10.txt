@@ -1,0 +1,13 @@
+PRACTICAL 10: STUDENT PORTAL WITH STRUCTURED ACADEMIC INFORMATION
+
+AIM
+To improve a student portal by presenting its content in a clear, structured layout and providing navigation and feedback facilities.
+
+INFORMATION ABOUT THE CODE
+The page uses semantic layout elements such as header, nav, main, section, article, aside and footer. Tables with headings and captions organise academic details and subject information. Lists and internal links support navigation. The feedback form groups related controls with fieldset and legend and uses labels, inputs, a dropdown and a textarea. An image is included in the page header.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <article>, <aside>, <br>, <caption>, <fieldset>, <footer>, <form>, <h1>, <h2>, <h3>, <header>, <hr>, <img>, <input>, <label>, <legend>, <li>, <main>, <nav>, <ol>, <option>, <p>, <section>, <select>, <small>, <strong>, <table>, <tbody>, <td>, <textarea>, <th>, <thead>, <tr>.
+
+NOTE
+This note describes the code in the matching Practical10.html file.

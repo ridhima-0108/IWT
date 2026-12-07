@@ -1,0 +1,13 @@
+PRACTICAL 4: COURSE INFORMATION PORTAL
+
+AIM
+To develop a course information webpage using ordered and unordered lists, tables, hyperlinks and navigation links.
+
+INFORMATION ABOUT THE CODE
+The page displays university and course information in separate sections. A table is used to organise information into rows and columns, while ordered and unordered lists present subjects, learning areas or resources. The nav section contains anchor links that move to different parts of the page. Header, section and footer elements provide a clear structure.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <footer>, <h1>, <h3>, <header>, <hr>, <img>, <li>, <nav>, <ol>, <p>, <section>, <table>, <td>, <th>, <tr>, <ul>.
+
+NOTE
+This note describes the code in the matching Practical4.html file.

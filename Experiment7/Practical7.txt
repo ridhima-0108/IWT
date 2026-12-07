@@ -1,0 +1,13 @@
+PRACTICAL 7: STUDENT REGISTRATION FORM WITH VALIDATION
+
+AIM
+To enhance a student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email and other appropriate attributes.
+
+INFORMATION ABOUT THE CODE
+This practical builds on a basic registration form and adds validation attributes to its input fields. The required attribute prevents empty mandatory fields, type=email checks email formatting, pattern restricts accepted characters or formats, and minlength/maxlength and min/max set allowed limits. Fieldset and legend group related details, while select, radio buttons, checkboxes and textarea collect different kinds of input.
+
+MAIN HTML/CSS CONCEPTS USED
+<b>, <br>, <button>, <fieldset>, <footer>, <form>, <h1>, <header>, <hr>, <input>, <legend>, <option>, <p>, <select>, <textarea>.
+
+NOTE
+This note describes the code in the matching Practical7.html file.

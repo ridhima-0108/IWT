@@ -1,0 +1,13 @@
+PRACTICAL 15: NEWS TODAY WEBPAGE
+
+AIM
+To create a responsive news portal that works across mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+
+INFORMATION ABOUT THE CODE
+The page is structured like a news website with a header, navigation area and separate news content blocks. CSS controls typography, colours, spacing, borders and the arrangement of content. Relative sizing and responsive layout rules help the page adjust to different screen widths. Images and links are used to present news stories and navigation.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <div>, <footer>, <h1>, <h2>, <h3>, <header>, <img>, <nav>, <p>, <span>.
+
+NOTE
+This note describes the code in the matching Practical15.html file.

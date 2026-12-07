@@ -1,0 +1,13 @@
+PRACTICAL 2: PERSONAL PROFILE WEBPAGE
+
+AIM
+To create a basic personal profile webpage using HTML elements to present personal information, interests, strengths, goals and contact details.
+
+INFORMATION ABOUT THE CODE
+The page uses the basic HTML document structure and headings to divide the profile into sections. Paragraphs describe the student, while bold, italic and underline tags highlight important text. An image is placed using the img tag, horizontal rules separate content, and mailto links allow visitors to open an email application. The page demonstrates simple text formatting, images and hyperlinks.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <b>, <br>, <h1>, <h2>, <hr>, <i>, <img>, <p>, <u>.
+
+NOTE
+This note describes the code in the matching Practical2.html file.

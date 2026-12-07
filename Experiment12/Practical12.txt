@@ -1,0 +1,13 @@
+PRACTICAL 12: STUDENT PROFILE USING CSS SELECTORS
+
+AIM
+To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+INFORMATION ABOUT THE CODE
+The webpage uses internal CSS to style a student profile. The universal selector applies a common box-sizing rule, element selectors style headings and other tags, and class and ID selectors target particular sections or elements. The layout uses properties such as margin, padding, border, background, width, display and flex alignment. Image sizing and text styling help organise the profile.
+
+MAIN HTML/CSS CONCEPTS USED
+<br>, <div>, <form>, <h1>, <h2>, <img>, <input>, <label>, <p>.
+
+NOTE
+This note describes the code in the matching Practical12.html file.

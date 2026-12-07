@@ -1,0 +1,13 @@
+PRACTICAL 14: RESPONSIVE FOOD MENU
+
+AIM
+To develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+INFORMATION ABOUT THE CODE
+The webpage displays food items as menu cards under a common heading. Flexbox properties arrange the cards, control the gap between them, and allow items to wrap when the available width changes. CSS sets colours, typography, padding, borders and card sizing. The viewport meta tag helps the layout adapt to mobile screen widths.
+
+MAIN HTML/CSS CONCEPTS USED
+<button>, <div>, <footer>, <h1>, <h2>, <h3>, <header>, <p>.
+
+NOTE
+This note describes the code in the matching Practical14.html file.

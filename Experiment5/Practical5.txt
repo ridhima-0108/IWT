@@ -1,0 +1,13 @@
+PRACTICAL 5: RANGREZ 2026 COLLEGE FEST WEBPAGE
+
+AIM
+To create a college event webpage incorporating images, audio and video using HTML elements and attributes.
+
+INFORMATION ABOUT THE CODE
+The page presents details of the Rangrez 2026 college festival. Tables are used to arrange and style parts of the layout, while headings, paragraphs and lists describe the event and its attractions. Images provide visual content, and the audio and video elements embed media files. Anchor links provide navigation to different event sections.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <audio>, <b>, <br>, <center>, <font>, <h1>, <h2>, <h3>, <hr>, <img>, <li>, <p>, <section>, <source>, <table>, <td>, <th>, <tr>, <ul>, <video>.
+
+NOTE
+This note describes the code in the matching Practical5.html file.

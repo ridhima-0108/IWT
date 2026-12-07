@@ -1,0 +1,13 @@
+PRACTICAL 11: CSS STYLING DEMONSTRATION
+
+AIM
+To create a webpage and style it using inline, internal and external CSS, demonstrating selectors, colours, units, typography and basic text styling.
+
+INFORMATION ABOUT THE CODE
+The HTML file demonstrates internal CSS inside the style element and links an external stylesheet named 11-style.css. CSS rules use element, class and ID selectors to target webpage content. Properties such as color, background-color, font-size, font-weight, padding, border and border-radius control appearance and spacing. The page also includes examples of text formatting.
+
+MAIN HTML/CSS CONCEPTS USED
+<b>, <div>, <footer>, <h1>, <h2>, <header>, <i>, <main>, <p>, <section>, <u>.
+
+NOTE
+This note describes the code in the matching Practical11.html file.

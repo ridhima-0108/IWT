@@ -1,0 +1,13 @@
+PRACTICAL 8: ONLINE COLLEGE COURSE PORTAL
+
+AIM
+To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+INFORMATION ABOUT THE CODE
+The webpage uses metadata in the head section to describe the page, identify its author and provide keywords and a description. A title and favicon are also specified. Semantic elements such as header, nav, main, section, article, aside and footer organise the content. Headings, paragraphs, lists, tables, images and links present course and college information.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <article>, <aside>, <b>, <center>, <footer>, <h1>, <h2>, <h3>, <header>, <hr>, <img>, <li>, <main>, <nav>, <ol>, <p>, <section>, <table>, <td>, <th>, <tr>, <ul>.
+
+NOTE
+This note describes the code in the matching Practical8.html file.
